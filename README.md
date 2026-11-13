@@ -26,6 +26,9 @@ nb-home 側の書き方のルールは nb-home の `.claude/CLAUDE.md` を参照
 | `foreign` | vocab.md `## 外国語` |
 | `coined` | vocab.md `## 造語` |
 
+books の `## name`（人名・作品名）、`## fav` などは集めない。
+クイズに出す種類は `src/config.ts` の `QUIZ_CATEGORIES` で決める（今は `word` / `yoji` / `foreign`）。
+
 ## 開発
 
 ```sh
