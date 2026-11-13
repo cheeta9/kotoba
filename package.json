@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "extract": "node scripts/extract.ts",
+    "test": "node --test 'scripts/**/*.test.ts'"
   },
   "dependencies": {
     "react": "^19.3.1",
