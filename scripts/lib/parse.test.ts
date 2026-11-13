@@ -70,6 +70,9 @@ describe('parseBook', () => {
 ## phrase
 - 欠伸を嚙み殺す（あくびをかみころす）
 
+## name
+- セザンヌ
+
 ## fav
 - 拾わない一文
 `

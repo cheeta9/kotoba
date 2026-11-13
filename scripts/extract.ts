@@ -8,6 +8,7 @@
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
 import { homedir } from 'node:os'
 import { join, resolve } from 'node:path'
+import { isQuizTarget, QUIZ_CATEGORIES } from '../src/config.ts'
 import type { WordEntry } from '../src/types/word.ts'
 import { mergeEntries, parseBook, parseBookFileName, parseVocab } from './lib/parse.ts'
 
@@ -51,6 +52,7 @@ const counts = new Map<string, number>()
 for (const w of words) counts.set(w.category, (counts.get(w.category) ?? 0) + 1)
 const summary = [...counts].map(([k, n]) => `${k}: ${n}`).join(', ')
 console.log(`${nbHome} から ${words.length} 件を集めました（${summary}）`)
+console.log(`うちクイズ対象（${QUIZ_CATEGORIES.join(', ')}）: ${words.filter(isQuizTarget).length} 件`)
 console.log(`→ ${outFile}`)
 if (warnings.length) {
   console.warn(`\n警告 ${warnings.length} 件:`)
