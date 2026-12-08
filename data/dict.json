@@ -1,0 +1,1496 @@
+{
+  "僥倖": {
+    "meaning": "思いがけない幸運。偶然に得たしあわせ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "幸甚": {
+    "meaning": "この上なく幸せなこと。手紙などで「ありがたく思います」の意を改まって表すのに用いる。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "冬虫夏草": {
+    "meaning": "昆虫などに寄生した菌類が、宿主の体からキノコを生やしたもの。漢方薬として珍重される。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "素寒貧": {
+    "meaning": "ひどく貧しく、何ひとつ持っていないこと。また、そのさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "インピーダンスミスマッチ": {
+    "meaning": "電気回路で接続部の特性が合わず信号が損なわれること。転じて、異なる仕組みや考え方の間の食い違い。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "ジェイウォーク": {
+    "meaning": "交通規則を無視して、横断歩道以外の場所や赤信号で道路を渡ること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "マッチポンプ": {
+    "meaning": "自分で問題を起こしておきながら、その解決も引き受けて利益や評価を得ること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "シャーデンフロイデ": {
+    "meaning": "他人の不幸や失敗を知ったときに湧き上がる喜び。いわゆる「他人の不幸は蜜の味」。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "安土桃山": {
+    "meaning": "織田信長・豊臣秀吉が天下を治めた16世紀後半の時代。豪華な城郭や障壁画に代表される文化が栄えた。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "がらんどう": {
+    "meaning": "中に何もなく、広々としてむなしいこと。また、そのような場所。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "だいだらぼっち": {
+    "meaning": "日本各地の伝説に登場する巨人。山や湖をつくったと伝えられる。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "素数蝉": {
+    "meaning": "13年または17年の周期で一斉に羽化し大量発生する、北アメリカの昆虫。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "春雨": {
+    "meaning": "春に静かに降る細かい雨。また、でんぷんから作る細い乾麺。（春の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "桃源郷": {
+    "meaning": "俗世間から離れた、争いのない平和で美しい別天地。ユートピア。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "潮騒": {
+    "meaning": "海の波が寄せては返すときに立てる、ざわめくような音。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "万華鏡": {
+    "meaning": "筒の中に鏡を組み、色ガラスなどの小片を入れたおもちゃ。回すと美しい模様が次々に現れる。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "邂逅": {
+    "meaning": "思いがけなく出会うこと。めぐりあい。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "花の雲": {
+    "meaning": "桜が一面に咲き連なり、遠くから白い雲のように見えるさま。（春の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-03T04:27:46.629Z"
+  },
+  "風薫る": {
+    "meaning": "初夏、若葉の香りを運ぶように、さわやかな南風が吹き渡ること。（夏の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "雁渡し": {
+    "meaning": "初秋から仲秋にかけて、雁が渡ってくる頃に吹く北風。（秋の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "淡雪": {
+    "meaning": "春先に降る、薄く積もってすぐに消えてしまう雪。（春の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "追憶": {
+    "meaning": "過ぎ去った日々や亡き人を思い出し、懐かしむこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "郷愁": {
+    "meaning": "故郷を懐かしく思う気持ち。また、過ぎ去った時代や物事に心ひかれる気持ち。ノスタルジー。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "述懐": {
+    "meaning": "心に抱いている思いや過去の出来事を、しみじみと語ること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "秋燈": {
+    "meaning": "夜長の頃にともす明かり。その下で読書などに親しむ情趣を含む。（秋の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "秋濤": {
+    "meaning": "台風の時期などに立つ、高く荒々しい波。（秋の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "暮秋": {
+    "meaning": "秋の終わりごろ。晩秋。また、陰暦九月の異称。（秋の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "ペトリコール": {
+    "meaning": "雨が降り始めたとき、乾いた地面から立ちのぼる独特のにおい。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "ゲオスミン": {
+    "meaning": "土の中の微生物がつくる物質。土のかび臭さや雨上がりのにおいのもとになる。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "村雨": {
+    "meaning": "ひとしきり強く降っては、すぐにやむ雨。にわか雨。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "五月雨": {
+    "meaning": "陰暦五月ごろに降り続く長雨。梅雨。転じて、物事が途切れ途切れに続くこと。（夏の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "遣らずの雨": {
+    "meaning": "帰ろうとする人を引き留めるかのように降り出す雨。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "宵の口": {
+    "meaning": "日が暮れて間もない頃。夜になったばかりの時分。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "終夜": {
+    "meaning": "一晩中。夜通し。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "朝まだき": {
+    "meaning": "夜がまだ明けきらない早朝。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "六花": {
+    "meaning": "雪の異称。結晶が六角形であることからいう。（冬の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "不香の花": {
+    "meaning": "雪を花に見立てた異称。においのない花の意から。（冬の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "風花": {
+    "meaning": "晴れた日に、風に乗ってちらちらと舞う雪。（冬の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "霏々": {
+    "meaning": "雪や雨が絶え間なく降り続くさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "蕭々": {
+    "meaning": "風や雨の音がもの寂しく聞こえるさま。また、もの寂しく感じられるさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "諡": {
+    "meaning": "身分の高い人や高僧の死後に、生前の行いをたたえて贈る名。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "秘色": {
+    "meaning": "青磁の、うすく青みがかった色。また、その色の青磁。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "灯ともし頃": {
+    "meaning": "夕暮れどき、家々が明かりをつけ始める頃。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "遠花火": {
+    "meaning": "遠くで打ち上げられ、小さく見えたり音が遅れて聞こえたりする花火。（夏の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "徒花": {
+    "meaning": "咲いても実を結ばない花。転じて、見かけは華やかでも実を伴わない物事。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "環": {
+    "meaning": "古代の装身具で、手首や腕に巻いた玉の輪。また、輪の形をしたもの。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "秋麗": {
+    "meaning": "秋の空が晴れわたり、日差しがやわらかくのどかなこと。（秋の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "東風": {
+    "meaning": "春に東から吹いてくる風。春の訪れを告げる風とされる。（春の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "峻別": {
+    "meaning": "厳しくはっきりと区別すること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "不惑": {
+    "meaning": "40歳の異称。孔子が『論語』で、四十にして迷いがなくなったと述べたことから。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "翡翠": {
+    "meaning": "水辺にすむ小鳥。背は青緑色に輝き、水中に飛び込んで魚を捕らえる。（夏の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "天香桂花": {
+    "meaning": "この上なく気高い香りを放つ花。転じて、気品にあふれた美しい女性のたとえ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "暗香疎影": {
+    "meaning": "夕暮れにほのかに漂う香りと、月光に映るまばらな枝の姿。梅の花の風情をいう。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "火樹銀花": {
+    "meaning": "灯火や花火が一面に光り輝くさま。華やかな夜景や祭りのにぎわいのたとえ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "破鏡重円": {
+    "meaning": "離ればなれになった夫婦が、再びめぐりあって元どおり一緒になること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "依依恋恋": {
+    "meaning": "思いを断ち切れず、名残惜しくて離れがたいさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "邂逅遭遇": {
+    "meaning": "思いがけず人や物事に巡り合うこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "百尺竿頭": {
+    "meaning": "到達しうる最高の地点。そこからさらに一歩を進めて向上を目指すこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "勇往邁進": {
+    "meaning": "目標に向かって、ためらわずにひたすら突き進むこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "不撓不屈": {
+    "meaning": "どんな困難にあっても、くじけずに意志を貫き通すこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "水滴石穿": {
+    "meaning": "小さな力でも根気よく続ければ、いつかは大きなことを成し遂げられるたとえ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "一日千秋": {
+    "meaning": "待ち遠しくて、わずかな時間がとても長く感じられること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "相思相愛": {
+    "meaning": "二人が互いに慕い合い、心が通じ合っていること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "比翼連理": {
+    "meaning": "男女の情愛が深く、仲むつまじいことのたとえ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "琴瑟相和": {
+    "meaning": "夫婦の仲がきわめてむつまじいことのたとえ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "白頭偕老": {
+    "meaning": "夫婦が髪が白くなる年まで、共に仲よく連れ添うこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "桜梅桃李": {
+    "meaning": "人はそれぞれ個性を持ち、他と比べずに自分らしく咲けばよいということのたとえ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "雲外蒼天": {
+    "meaning": "困難を乗り越えて努力すれば、その先には晴れやかな未来が待っているということ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "花様年華": {
+    "meaning": "女性が最も美しく輝いている年頃。人生で最も華やかな時期。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "夙夜夢寐": {
+    "meaning": "朝早くから夜遅くまで、寝ても覚めても絶えず思い続けること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "点滴穿石": {
+    "meaning": "わずかな努力でも積み重ねれば、やがて大きな成果につながるというたとえ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "百折不撓": {
+    "meaning": "何度失敗しても、決して志をくじけさせないこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "泥中之蓮": {
+    "meaning": "汚れた環境にあっても、それに染まらず清らかさを保つことのたとえ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "一蓮托生": {
+    "meaning": "結果の善し悪しにかかわらず、最後まで行動や運命を共にすること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "春樹暮雲": {
+    "meaning": "遠く離れた友人を懐かしく思うこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "春愁秋思": {
+    "meaning": "季節の移ろいにつれて、なんとなくもの思いに沈むこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "浮生若夢": {
+    "meaning": "人の世ははかなく、まぼろしのように短いということ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "人生朝露": {
+    "meaning": "人の命は、日が昇れば消えるしずくのように、はかなく短いということ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:43:24.080Z"
+  },
+  "白河夜船": {
+    "meaning": "ぐっすり眠り込んでいて、何が起きたのかまったく知らないこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "万里一空": {
+    "meaning": "どこまで行っても同じ空の下であること。転じて、目標を見失わず努力し続けること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "暮色蒼然": {
+    "meaning": "夕暮れどきの景色が、次第に薄暗くなっていくさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "紫幹翠葉": {
+    "meaning": "山の木々が色鮮やかに茂り、美しく映える景色。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "雲煙過眼": {
+    "meaning": "目の前を過ぎ去るかすみのように、物事に執着せず心にとどめないこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "鏡花水月": {
+    "meaning": "目には見えても手に取ることのできないもの。また、言葉では言い表せない奥深い趣。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "会者定離": {
+    "meaning": "出会った者とは、いつか必ず別れる運命にあるということ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "夢幻泡影": {
+    "meaning": "この世のすべてのものは実体がなく、はかないということ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "落花流水": {
+    "meaning": "過ぎゆく春の情景。転じて、男女が互いに慕い合うこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "諸行無常": {
+    "meaning": "この世のあらゆるものは絶えず移り変わり、永遠に変わらないものはないということ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "星離雨散": {
+    "meaning": "集まっていた人々が、散り散りに別れていくこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "飛花落葉": {
+    "meaning": "春に舞う花びらや秋に散る木の葉のように、世の中が絶えず移り変わること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "雲心月性": {
+    "meaning": "名誉や利益を求めず、とらわれのない清らかな心でいること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "百花繚乱": {
+    "meaning": "色とりどりの草木が咲き乱れること。転じて、優れた人物や業績が一時に数多く現れること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "前途洋洋": {
+    "meaning": "将来が大きく開けていて、希望に満ちているさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "明珠在掌": {
+    "meaning": "貴重な宝玉が手のひらの中にあること。かけがえのない大切なもの（特に愛する我が子）のたとえ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "不易流行": {
+    "meaning": "変わらない本質を大切にしつつ、新しい変化も取り入れていくこと。松尾芭蕉の俳諧の理念。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "知行合一": {
+    "meaning": "学んだことは実践してこそ意味があり、認識と実践は切り離せないということ。陽明学の教え。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "泰然自若": {
+    "meaning": "落ち着き払っていて、何事にも動じないさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "蜉蝣一期": {
+    "meaning": "朝生まれて夕べに死ぬ虫のように、人の一生ははかなく短いということ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "一場春夢": {
+    "meaning": "人生の栄華は、ひとときのまぼろしのようにはかないということ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "槿花一日": {
+    "meaning": "栄華がはかないことのたとえ。ムクゲの花が朝咲いて夕方にはしぼむことから。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "隔世之感": {
+    "meaning": "時代がすっかり移り変わってしまったと、しみじみ感じること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "人面桃花": {
+    "meaning": "以前に出会った美しい人に、再び会うことができない嘆き。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "サウダージ": {
+    "meaning": "失ったものや遠く離れたものを懐かしみ、もう戻らないと知りつつ恋い焦がれる切ない気持ち。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "ゼーンズフト": {
+    "meaning": "遠くにあるもの、手の届かないものへの、満たされることのない強いあこがれ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "ヴィラハ": {
+    "meaning": "愛する人と離ればなれになったときの痛み。その痛みによって、愛の深さに気づくこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "モーンガータ": {
+    "meaning": "月の光が水面に映り、道のように細長く伸びて見えるもの。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "フィーカ": {
+    "meaning": "コーヒーと甘いお菓子を用意して、仲間とおしゃべりを楽しむひとやすみの時間。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "ヌンチ": {
+    "meaning": "その場の空気や相手の気持ちを、言葉にされなくても敏感に察する力。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "キリグ": {
+    "meaning": "好きな人とのやりとりなどで、胸がときめき、そわそわと舞い上がるような気持ち。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "ティアム": {
+    "meaning": "初めて誰かと出会ったとき、相手の瞳にきらめきを感じること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "シンパティクシュ": {
+    "meaning": "初対面でも、なんとなく好感や信頼を抱ける人について言う言葉。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "カプレカー定数": {
+    "meaning": "数の各桁を並べ替えた最大数から最小数を引く操作を繰り返すと、行き着く数。四桁なら6174。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "奢侈": {
+    "meaning": "身分や必要の程度を超えて、ぜいたくをすること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "悪食": {
+    "meaning": "普通は食べないようなものを好んで食べること。いかもの食い。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "悪辣": {
+    "meaning": "やり方がひどくあくどく、情け容赦のないこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "碧眼白皙": {
+    "meaning": "青い目と白い肌。西洋人の容貌をいう。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "面妖": {
+    "meaning": "不思議なこと。奇妙で怪しいこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "午睡": {
+    "meaning": "昼寝。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "妄執": {
+    "meaning": "心の迷いから生じ、どうしても断ち切れない深いこだわり。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "胴間声": {
+    "meaning": "調子はずれの、濁った太い声。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "鳥打帽": {
+    "meaning": "前びさしのついた、平たく丸い布製の帽子。ハンチング。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "檳榔樹": {
+    "meaning": "熱帯アジア原産のヤシ科の常緑高木。種子は噛む嗜好品として用いられる。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "矮躯": {
+    "meaning": "背丈の低いからだ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "与太話": {
+    "meaning": "くだらない話。でたらめな話。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "無辜": {
+    "meaning": "罪がないこと。また、罪のない人。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "厚顔無恥": {
+    "meaning": "ずうずうしく、人の迷惑や体裁を少しも気にかけないさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "手水舎": {
+    "meaning": "神社や寺で、参拝者が手や口を清めるための水を備えた建物。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "反駁": {
+    "meaning": "相手の意見や批判に対して、言い返して論じること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "亀毛兎角": {
+    "meaning": "実際にはあり得ないもののたとえ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "耄碌": {
+    "meaning": "年をとって、頭や体の働きが鈍くなること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "我田引水": {
+    "meaning": "自分に都合のいいように、物事を言ったり進めたりすること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "迂遠": {
+    "meaning": "回りくどくて、すぐには役に立たないこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "稚気": {
+    "meaning": "子供っぽい気持ちや心。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "委細": {
+    "meaning": "詳しい事情や事柄のすべて。「—承知」",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "洒脱": {
+    "meaning": "俗っぽさがなく、さっぱりとしてあか抜けていること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "殊勝": {
+    "meaning": "心がけや行いが感心なこと。けなげなこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "児戯": {
+    "meaning": "子供の遊び。転じて、取るに足らない幼稚な振る舞い。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "嗜虐": {
+    "meaning": "他人を苦しめたりいじめたりすることを好むこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:12.244Z"
+  },
+  "戯画": {
+    "meaning": "人や社会を誇張・風刺して、こっけいに描いた絵。カリカチュア。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "揺籃期": {
+    "meaning": "物事が発達する初めの段階。また、幼年時代。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "無私": {
+    "meaning": "自分の利益や感情をまじえないこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "軽侮": {
+    "meaning": "相手を軽んじ、あなどること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "スパンドレル": {
+    "meaning": "建築で、アーチと柱などの間にできる三角形の部分。進化生物学では、他の形質の副産物として生じた形質をいう。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "艘": {
+    "meaning": "船、特に小さな船を数える語。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "畝": {
+    "meaning": "作物を植えるため、畑の土を細長く盛り上げた所。また、土地の面積の単位。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "相貌": {
+    "meaning": "顔かたち。顔つき。また、物事の様子。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "静謐": {
+    "meaning": "静かで落ち着いていること。世の中が穏やかに治まっていること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "跋扈": {
+    "meaning": "悪い者などが、のさばってほしいままに振る舞うこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "白痴": {
+    "meaning": "知能の発達が著しく遅れていること。現在は差別的な表現として用いない。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "掌": {
+    "meaning": "手のひら。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "木霊": {
+    "meaning": "山や谷で、声や音が反響して返ってくること。やまびこ。また、樹木に宿る精霊。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "敷衍": {
+    "meaning": "意味や趣旨を、例などを加えて押し広げ、詳しく説明すること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "名士連": {
+    "meaning": "世間に名の知れた人たちの一団。有名人たち。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "自己欺瞞": {
+    "meaning": "自分の本心や良心に反していると知りながら、それを自分に対して正当化すること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "諦念": {
+    "meaning": "道理を悟る心。また、あきらめの気持ち。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "知悉": {
+    "meaning": "細かい点まで、すっかり知り尽くしていること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "陥穽": {
+    "meaning": "落とし穴。転じて、人をおとしいれるための策略。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "符丁": {
+    "meaning": "仲間内だけで通じる合図や言葉。隠語。また、商品につける値段などの目印。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "三和土": {
+    "meaning": "土間を、土・石灰・にがりなどを混ぜて塗り固めたもの。また、その土間。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "路傍": {
+    "meaning": "道のほとり。道ばた。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "沈丁花": {
+    "meaning": "早春に、香りの強い小さな花を手まり状に咲かせる常緑低木。（春の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "貉": {
+    "meaning": "アナグマの別名。また、タヌキを指すこともある。「同じ穴の—」",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "闖入者": {
+    "meaning": "断りもなく、突然入り込んでくる者。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "鷹揚": {
+    "meaning": "小さなことにこだわらず、ゆったりと落ち着いているさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "矩形": {
+    "meaning": "四つの角がすべて直角の四角形。長方形。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "胡坐": {
+    "meaning": "両足を前で組んで、楽な姿勢で座ること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "浮き世疲れ": {
+    "meaning": "わずらわしい世の中の暮らしに、心身ともに疲れてしまうこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "極彩色": {
+    "meaning": "非常に派手で、きらびやかな色どり。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "珍重": {
+    "meaning": "珍しいものとして大切にすること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "ジゴロ": {
+    "meaning": "女性に養われて暮らす男。ひも。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "辛苦": {
+    "meaning": "つらく苦しいこと。苦労。「艱難—」",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "緑青色": {
+    "meaning": "銅にできるさびのような、くすんだ青緑色。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "ニヒル": {
+    "meaning": "虚無的で、冷ややかに世間を見るさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "ターンオーバーの目玉焼き": {
+    "meaning": "卵を裏返して、両面を焼いた目玉焼き。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "彫心鏤骨": {
+    "meaning": "非常に苦心して、詩文などを推敲し練り上げること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "玉稿": {
+    "meaning": "相手の原稿を敬っていう語。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "無意識裡": {
+    "meaning": "自分では気づかないうちに。意識しないまま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "カリカチュア": {
+    "meaning": "人物や社会の特徴を誇張して、こっけいに描いた絵や文章。風刺画。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "裏葉色": {
+    "meaning": "草木の葉の裏のような、白みがかった薄い緑色。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "擬宝珠": {
+    "meaning": "橋の欄干などの柱の頭につける、ネギの花に似た宝珠形の飾り。また、その形に似た花をつける多年草。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "憧憬": {
+    "meaning": "あこがれること。強く心ひかれること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "無調性音楽": {
+    "meaning": "特定の主音や調を持たずに作られた音楽。20世紀初めにシェーンベルクらが確立した。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "感興": {
+    "meaning": "物事に触れて心に湧き起こる興味やおもしろみ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "磊落": {
+    "meaning": "心が広く、小さなことにこだわらないさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "百鬼夜行": {
+    "meaning": "多くの妖怪が夜中に列をなして歩くこと。転じて、悪人どもが勝手気ままに振る舞うこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "情趣": {
+    "meaning": "しみじみとした味わいや趣。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "枯淡": {
+    "meaning": "俗っぽさがなく、あっさりした中に深い味わいがあること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "頽廃": {
+    "meaning": "道徳や気風が衰えて、不健全になること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "年増": {
+    "meaning": "娘盛りを過ぎた女性。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "向付": {
+    "meaning": "懐石料理で、膳の奥側に置く料理。刺身やなますなどを盛る。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "雲丹": {
+    "meaning": "海にすむ、とげに覆われた棘皮動物。また、その卵巣を食用にしたもの。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "錦糸卵": {
+    "meaning": "薄焼き卵を細く糸のように切ったもの。ちらし寿司などに添える。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "格子縞": {
+    "meaning": "縦横の線が直角に交わる、碁盤の目のような模様。チェック。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "芥子色": {
+    "meaning": "くすんだ濃い黄色。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "プロバビリティの犯罪": {
+    "meaning": "確実ではないが、うまくいけば相手が死ぬかもしれない仕掛けを用いた犯罪。江戸川乱歩が名付けた。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "子望月": {
+    "meaning": "満月の前夜、陰暦十四日の夜の月。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "星食": {
+    "meaning": "月が恒星や惑星の前を通り、それらを隠す現象。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:44:44.299Z"
+  },
+  "木阿弥": {
+    "meaning": "一度よくなったものが、再び元の悪い状態に戻ること。「元の—」",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "嘱託": {
+    "meaning": "仕事を頼んで任せること。また、正式な職員ではなく、その仕事を任された人。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "耽溺": {
+    "meaning": "よくないことに夢中になり、ほかを顧みなくなること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "喜色": {
+    "meaning": "うれしそうな顔つきや様子。「—満面」",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "林立": {
+    "meaning": "細長いものが、林の木々のように数多く立ち並ぶこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "茫漠": {
+    "meaning": "広々として、とりとめのないさま。ぼんやりとしてつかみどころがないさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "店子": {
+    "meaning": "家を借りている人。借家人。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "諒解": {
+    "meaning": "事情をくみ取って、納得すること。承知すること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "在処": {
+    "meaning": "物のある場所。人のいる所。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "傾注": {
+    "meaning": "ある一つのことに、力や心をすべて注ぎ込むこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "言祝ぐ": {
+    "meaning": "言葉で祝福する。祝いの言葉を述べる。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "注進": {
+    "meaning": "事件などを急いで目上の人に報告すること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "朴念仁": {
+    "meaning": "無口で愛想のない人。また、人情や物の道理が分からない人。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "佇立": {
+    "meaning": "しばらくの間、じっと立ち止まっていること。たたずむこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "呻吟": {
+    "meaning": "苦しんでうめくこと。また、詩文などを作るのに苦心すること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "嘆息": {
+    "meaning": "悲しんだり失望したりして、ため息をつくこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "端座": {
+    "meaning": "姿勢を正して、きちんと座ること。正座。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "業": {
+    "meaning": "仏教で、未来に報いをもたらす善悪の行い。また、理性では抑えられない心の働き。「—が深い」",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "拘泥": {
+    "meaning": "必要以上にこだわること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "真鍮": {
+    "meaning": "銅と亜鉛の合金。黄色く光沢があり、金管楽器などに用いられる。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "空恐ろしい": {
+    "meaning": "これから先どうなるかを思うと、なんとなく不安で恐ろしい。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "慇懃": {
+    "meaning": "非常に丁寧で礼儀正しいこと。「—無礼」",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "嗜虐心": {
+    "meaning": "他人を苦しめたりいじめたりして喜ぶ気持ち。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "飄々": {
+    "meaning": "世間のことにこだわらず、つかみどころがなく超然としているさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "めれん": {
+    "meaning": "ひどく酒に酔うこと。泥酔。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "凄絶": {
+    "meaning": "たとえようもないほど、すさまじいこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "疾風": {
+    "meaning": "急に激しく吹き起こる風。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "謹啓": {
+    "meaning": "手紙の書き出しに用いる、つつしんで申し上げるという意の語。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "装幀": {
+    "meaning": "本の表紙・カバー・箱などのデザインや仕立て。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "茫洋": {
+    "meaning": "広々として限りがないさま。また、人物がおおらかで、つかみどころがないさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "旧弊": {
+    "meaning": "古い習慣や考え方の弊害。また、古い考えにとらわれているさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "豪放磊落": {
+    "meaning": "度量が大きく快活で、小さなことにこだわらないさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "勅許": {
+    "meaning": "天皇の許可。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "養生": {
+    "meaning": "健康に気を配り、体を大切にすること。また、病後の手当て。工事中の保護のことにも言う。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "明朗快活": {
+    "meaning": "明るく朗らかで、はきはきと元気なさま。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "相好": {
+    "meaning": "顔つき。表情。「—を崩す」",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "徴候": {
+    "meaning": "物事が起こる前ぶれ。きざし。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "慟哭": {
+    "meaning": "悲しみのあまり、声を上げて激しく泣くこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "畢竟": {
+    "meaning": "つまるところ。結局。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "透徹": {
+    "meaning": "筋道がはっきりと通っていること。また、澄みきっていること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "輾転反側": {
+    "meaning": "悩みや心配事で眠れず、何度も寝返りを打つこと。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "羊歯": {
+    "meaning": "胞子で増える植物の一群。葉の裏に胞子嚢をつける。ワラビやゼンマイもその仲間。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "浪花節": {
+    "meaning": "三味線を伴奏に、義理人情を題材とした物語を語る芸能。浪曲。転じて、義理人情に訴えるような考え方。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "横恋慕": {
+    "meaning": "結婚している人や恋人のいる人に、横から思いを寄せること。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "蠢く": {
+    "meaning": "虫などが、もぞもぞと動く。また、陰で人知れず活動する。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "岨道": {
+    "meaning": "険しい山の、崖に沿った細い道。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "薄暮": {
+    "meaning": "日が暮れかけて薄暗い頃。夕暮れ。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "鼻緒": {
+    "meaning": "下駄や草履の、足の指にかけるひも。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "猫車": {
+    "meaning": "土砂などを運ぶのに使う、一輪の手押し車。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "御影石": {
+    "meaning": "花崗岩の石材としての呼び名。墓石や建築に用いられる。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "左義長": {
+    "meaning": "小正月に、門松やしめ飾りなどの正月飾りを集めて焼く火祭り。どんど焼き。（新年の季語）",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  },
+  "ぴかどん": {
+    "meaning": "原子爆弾の俗称。閃光と爆音から。",
+    "status": "generated",
+    "model": "claude-code",
+    "updatedAt": "2026-12-08T07:45:07.771Z"
+  }
+}
