@@ -1,122 +1,91 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { useMemo, useState } from 'react'
+import { Home, type Settings } from './components/Home.tsx'
+import { Quiz, type Answer } from './components/Quiz.tsx'
+import { Result } from './components/Result.tsx'
+import { QUIZ_CATEGORIES } from './config.ts'
+import { dict, words } from './data.ts'
+import { buildPool, makeQuestion, pickItems, recordAnswer, type Question, type QuizItem } from './lib/quiz.ts'
+import { clearStats, loadSettings, loadStats, saveSettings, saveStats } from './lib/storage.ts'
 
-function App() {
-  const [count, setCount] = useState(0)
-
-  return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+const DEFAULT_SETTINGS: Settings = {
+  mode: 'meaning',
+  categories: [...QUIZ_CATEGORIES],
+  count: 10,
+  weighted: true,
 }
 
-export default App
+type Screen = { name: 'home' } | { name: 'quiz'; questions: Question[] } | { name: 'result'; answers: Answer[] }
+
+export default function App() {
+  const allItems = useMemo(() => buildPool(words, dict, QUIZ_CATEGORIES), [])
+  const [settings, setSettings] = useState(() => loadSettings(DEFAULT_SETTINGS))
+  const [stats, setStats] = useState(loadStats)
+  const [screen, setScreen] = useState<Screen>({ name: 'home' })
+  // 問題を作り直したときに Quiz の中の状態をリセットするためのキー
+  const [round, setRound] = useState(0)
+
+  const pool = useMemo(() => allItems.filter((it) => settings.categories.includes(it.category)), [allItems, settings.categories])
+
+  function updateSettings(next: Settings) {
+    setSettings(next)
+    saveSettings(next)
+  }
+
+  function start(items: QuizItem[]) {
+    // ハズレの選択肢は、選んでいる種類に関係なく全体から（同じ種類を優先して）選ぶ
+    setScreen({ name: 'quiz', questions: items.map((it) => makeQuestion(it, allItems)) })
+    setRound((r) => r + 1)
+  }
+
+  function handleAnswer(item: QuizItem, correct: boolean) {
+    setStats((prev) => {
+      const next = recordAnswer(prev, item.surface, correct)
+      saveStats(next)
+      return next
+    })
+  }
+
+  return (
+    <div className="app">
+      <header className="app-header">
+        <button type="button" className="logo" onClick={() => setScreen({ name: 'home' })}>
+          kotoba
+        </button>
+      </header>
+      <main>
+        {screen.name === 'home' && (
+          <Home
+            settings={settings}
+            onChange={updateSettings}
+            poolSize={pool.length}
+            stats={stats}
+            allItems={allItems}
+            onStart={() => start(pickItems(pool, settings.count || pool.length, stats, settings.weighted))}
+            onResetStats={() => {
+              clearStats()
+              setStats({})
+            }}
+          />
+        )}
+        {screen.name === 'quiz' && (
+          <Quiz
+            key={round}
+            questions={screen.questions}
+            mode={settings.mode}
+            onAnswer={handleAnswer}
+            onFinish={(answers) => setScreen({ name: 'result', answers })}
+            onQuit={() => setScreen({ name: 'home' })}
+          />
+        )}
+        {screen.name === 'result' && (
+          <Result
+            answers={screen.answers}
+            onRetryWrong={(items) => start(items)}
+            onAgain={() => start(pickItems(pool, settings.count || pool.length, stats, settings.weighted))}
+            onHome={() => setScreen({ name: 'home' })}
+          />
+        )}
+      </main>
+    </div>
+  )
+}

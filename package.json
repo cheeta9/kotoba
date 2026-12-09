@@ -9,7 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "extract": "node scripts/extract.ts",
-    "test": "node --test 'scripts/**/*.test.ts'",
+    "test": "node --test 'scripts/**/*.test.ts' 'src/**/*.test.ts'",
     "meanings": "node scripts/generate-meanings.ts"
   },
   "dependencies": {
