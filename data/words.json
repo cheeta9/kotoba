@@ -1,0 +1,3536 @@
+[
+  {
+    "surface": "僥倖",
+    "reading": "ぎょうこう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "幸甚",
+    "reading": "こうじん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "冬虫夏草",
+    "reading": "とうちゅうかそう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "素寒貧",
+    "reading": "すかんぴん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "インピーダンスミスマッチ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "ジェイウォーク",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "マッチポンプ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "シャーデンフロイデ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "安土桃山",
+    "reading": "あづちももやま",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "がらんどう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "だいだらぼっち",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "素数蝉",
+    "reading": "そすうぜみ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "春雨",
+    "reading": "はるさめ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "桃源郷",
+    "reading": "とうげんきょう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "潮騒",
+    "reading": "しおさい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "万華鏡",
+    "reading": "まんげきょう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "邂逅",
+    "reading": "かいこう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "花の雲",
+    "reading": "はなのくも",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "風薫る",
+    "reading": "かぜかおる",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "雁渡し",
+    "reading": "かりわたし",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "淡雪",
+    "reading": "あわゆき",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "追憶",
+    "reading": "ついおく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "郷愁",
+    "reading": "きょうしゅう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "述懐",
+    "reading": "じゅっかい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "秋燈",
+    "reading": "しゅうとう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "秋濤",
+    "reading": "しゅうとう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "暮秋",
+    "reading": "ぼしゅう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "ペトリコール",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "ゲオスミン",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "村雨",
+    "reading": "むらさめ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "五月雨",
+    "reading": "さみだれ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "遣らずの雨",
+    "reading": "やらずのあめ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "宵の口",
+    "reading": "よいのくち",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "終夜",
+    "reading": "よもすがら",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "朝まだき",
+    "reading": "あさまだき",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "六花",
+    "reading": "りっか",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "不香の花",
+    "reading": "ふきょうのはな",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "風花",
+    "reading": "かざはな",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "霏々",
+    "reading": "ひひ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "蕭々",
+    "reading": "しょうしょう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "諡",
+    "reading": "おくりな",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "秘色",
+    "reading": "ひそく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "灯ともし頃",
+    "reading": "ひともしごろ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "遠花火",
+    "reading": "とおはなび",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "徒花",
+    "reading": "あだばな",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "環",
+    "reading": "たまき",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "秋麗",
+    "reading": "あきうらら",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "東風",
+    "reading": "こち",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "峻別",
+    "reading": "しゅんべつ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "不惑",
+    "reading": "ふわく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "翡翠",
+    "reading": "かわせみ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "天香桂花",
+    "reading": "てんこうけいか",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "暗香疎影",
+    "reading": "あんこうそえい",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "火樹銀花",
+    "reading": "かじゅぎんか",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "破鏡重円",
+    "reading": "はきょうじゅうえん",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "依依恋恋",
+    "reading": "いいれんれん",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "邂逅遭遇",
+    "reading": "かいこうそうぐう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "百尺竿頭",
+    "reading": "ひゃくせきかんとう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "勇往邁進",
+    "reading": "ゆうおうまいしん",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "不撓不屈",
+    "reading": "ふとうふくつ",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "水滴石穿",
+    "reading": "すいてきせきせん",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "一日千秋",
+    "reading": "いちじつせんしゅう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "相思相愛",
+    "reading": "そうしそうあい",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "比翼連理",
+    "reading": "ひよくれんり",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "琴瑟相和",
+    "reading": "きんしつそうわ",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "白頭偕老",
+    "reading": "はくとうかいろう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "桜梅桃李",
+    "reading": "おうばいとうり",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "雲外蒼天",
+    "reading": "うんがいそうてん",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "花様年華",
+    "reading": "かようねんか",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "夙夜夢寐",
+    "reading": "しゅくやむび",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "点滴穿石",
+    "reading": "てんてきせんせき",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "百折不撓",
+    "reading": "ひゃくせつふとう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "泥中之蓮",
+    "reading": "でいちゅうのはす",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "一蓮托生",
+    "reading": "いちれんたくしょう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "春樹暮雲",
+    "reading": "しゅんじゅぼうん",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "春愁秋思",
+    "reading": "しゅんしゅうしゅうし",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "浮生若夢",
+    "reading": "ふせいじゃくむ",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "人生朝露",
+    "reading": "じんせいちょうろ",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "白河夜船",
+    "reading": "しらかわよふね",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "万里一空",
+    "reading": "ばんりいっくう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "暮色蒼然",
+    "reading": "ぼしょくそうぜん",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "紫幹翠葉",
+    "reading": "しかんすいよう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "雲煙過眼",
+    "reading": "うんえんかがん",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "鏡花水月",
+    "reading": "きょうかすいげつ",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "会者定離",
+    "reading": "えしゃじょうり",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "夢幻泡影",
+    "reading": "むげんほうよう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "落花流水",
+    "reading": "らっかりゅうすい",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "諸行無常",
+    "reading": "しょぎょうむじょう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "星離雨散",
+    "reading": "せいりうさん",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "飛花落葉",
+    "reading": "ひからくよう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "雲心月性",
+    "reading": "うんしんげっせい",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "百花繚乱",
+    "reading": "ひゃっかりょうらん",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "前途洋洋",
+    "reading": "ぜんとようよう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "明珠在掌",
+    "reading": "めいしゅざいしょう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "不易流行",
+    "reading": "ふえきりゅうこう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "知行合一",
+    "reading": "ちこうごういつ",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "泰然自若",
+    "reading": "たいぜんじじゃく",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "蜉蝣一期",
+    "reading": "ふゆうのいちご",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "一場春夢",
+    "reading": "いちじょうのしゅんむ",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "槿花一日",
+    "reading": "きんかいちじつ",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "隔世之感",
+    "reading": "かくせいのかん",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "人面桃花",
+    "reading": "じんめんとうか",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "月に叢雲花に風",
+    "reading": "つきにむらくもはなにかぜ",
+    "category": "idiom",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "サウダージ",
+    "original": "Saudade",
+    "language": "ポルトガル語",
+    "category": "foreign",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "ゼーンズフト",
+    "original": "Sehnsucht",
+    "language": "ドイツ語",
+    "category": "foreign",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "ヴィラハ",
+    "original": "Viraha",
+    "language": "サンスクリット語",
+    "category": "foreign",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "モーンガータ",
+    "original": "Mångata",
+    "language": "スウェーデン語",
+    "category": "foreign",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "フィーカ",
+    "original": "Fika",
+    "language": "スウェーデン語",
+    "category": "foreign",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "ヌンチ",
+    "original": "Nunchi",
+    "language": "韓国語",
+    "category": "foreign",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "キリグ",
+    "original": "Kilig",
+    "language": "タガログ語",
+    "category": "foreign",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "ティアム",
+    "original": "Tiam",
+    "language": "ペルシャ語",
+    "category": "foreign",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "シンパティクシュ",
+    "original": "Szimpatikus",
+    "language": "ハンガリー語",
+    "category": "foreign",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "逢遥",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "約痕",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "またねの亡霊",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "時香",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "夕郷",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "金木犀の亡霊",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "解汐",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "汀憶",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "遠浅のふたり",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "月沁",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "夜澄み",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "宵綻び",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "秋透",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "風栞",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "茜仕舞い",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "空綻",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "揺憶",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "風の標本",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "茜静寂",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "夕綴じ",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "悲憎転化",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "過去競争",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "選択残響",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "微笑鎧",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "魂衣替",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "奇逢",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "巡香",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "季残り",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "戻景",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "憶那",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "アングリーピエロ",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "オイコット",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "八の字文化",
+    "category": "coined",
+    "sources": [
+      {
+        "file": "words/vocab.md"
+      }
+    ]
+  },
+  {
+    "surface": "カプレカー定数",
+    "reading": "かぷれかーていすう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "奢侈",
+    "reading": "しゃし",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "悪食",
+    "reading": "あくじき",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "悪辣",
+    "reading": "あくらつ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "碧眼白皙",
+    "reading": "へきがんはくせき",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "面妖",
+    "reading": "めんよう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "午睡",
+    "reading": "ごすい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "妄執",
+    "reading": "もうしゅう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "胴間声",
+    "reading": "どうまごえ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "鳥打帽",
+    "reading": "とりうちぼう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "檳榔樹",
+    "reading": "びんろうじゅ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "矮躯",
+    "reading": "わいく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "与太話",
+    "reading": "よたばなし",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "無辜",
+    "reading": "むこ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "厚顔無恥",
+    "reading": "こうがんむち",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "手水舎",
+    "reading": "ちょうずや",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "反駁",
+    "reading": "はんばく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "亀毛兎角",
+    "reading": "きもうとかく",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "耄碌",
+    "reading": "もうろく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "我田引水",
+    "reading": "がでんいんすい",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "迂遠",
+    "reading": "うえん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "稚気",
+    "reading": "ちき",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "委細",
+    "reading": "いさい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "洒脱",
+    "reading": "しゃだつ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      },
+      {
+        "file": "books/今日の芸術-岡本太郎.md",
+        "book": {
+          "title": "今日の芸術",
+          "author": "岡本太郎"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "殊勝",
+    "reading": "しゅしょう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "児戯",
+    "reading": "じぎ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "嗜虐",
+    "reading": "しぎゃく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "脛に傷を持つ",
+    "reading": "すねにきずをもつ",
+    "category": "idiom",
+    "sources": [
+      {
+        "file": "books/その可能性はすでに考えた-井上真偽.md",
+        "book": {
+          "title": "その可能性はすでに考えた",
+          "author": "井上真偽"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "戯画",
+    "reading": "ぎが",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/なぜ人はアートを楽しむように進化したのか-アンジャン・チャタジー.md",
+        "book": {
+          "title": "なぜ人はアートを楽しむように進化したのか",
+          "author": "アンジャン・チャタジー"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "揺籃期",
+    "reading": "ようらんき",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/なぜ人はアートを楽しむように進化したのか-アンジャン・チャタジー.md",
+        "book": {
+          "title": "なぜ人はアートを楽しむように進化したのか",
+          "author": "アンジャン・チャタジー"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "無私",
+    "reading": "むし",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/なぜ人はアートを楽しむように進化したのか-アンジャン・チャタジー.md",
+        "book": {
+          "title": "なぜ人はアートを楽しむように進化したのか",
+          "author": "アンジャン・チャタジー"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "軽侮",
+    "reading": "けいぶ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/なぜ人はアートを楽しむように進化したのか-アンジャン・チャタジー.md",
+        "book": {
+          "title": "なぜ人はアートを楽しむように進化したのか",
+          "author": "アンジャン・チャタジー"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "スパンドレル",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/なぜ人はアートを楽しむように進化したのか-アンジャン・チャタジー.md",
+        "book": {
+          "title": "なぜ人はアートを楽しむように進化したのか",
+          "author": "アンジャン・チャタジー"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "艘",
+    "reading": "そう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/なぜ人はアートを楽しむように進化したのか-アンジャン・チャタジー.md",
+        "book": {
+          "title": "なぜ人はアートを楽しむように進化したのか",
+          "author": "アンジャン・チャタジー"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "畝",
+    "reading": "うね",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/なぜ人はアートを楽しむように進化したのか-アンジャン・チャタジー.md",
+        "book": {
+          "title": "なぜ人はアートを楽しむように進化したのか",
+          "author": "アンジャン・チャタジー"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "相貌",
+    "reading": "そうぼう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/なぜ人はアートを楽しむように進化したのか-アンジャン・チャタジー.md",
+        "book": {
+          "title": "なぜ人はアートを楽しむように進化したのか",
+          "author": "アンジャン・チャタジー"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "静謐",
+    "reading": "せいひつ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/なぜ人はアートを楽しむように進化したのか-アンジャン・チャタジー.md",
+        "book": {
+          "title": "なぜ人はアートを楽しむように進化したのか",
+          "author": "アンジャン・チャタジー"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "跋扈",
+    "reading": "ばっこ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/なぜ人はアートを楽しむように進化したのか-アンジャン・チャタジー.md",
+        "book": {
+          "title": "なぜ人はアートを楽しむように進化したのか",
+          "author": "アンジャン・チャタジー"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "白痴",
+    "reading": "はくち",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/アルジャーノンに花束を-ダニエル・キイス.md",
+        "book": {
+          "title": "アルジャーノンに花束を",
+          "author": "ダニエル・キイス"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "掌",
+    "reading": "たなごころ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/アルジャーノンに花束を-ダニエル・キイス.md",
+        "book": {
+          "title": "アルジャーノンに花束を",
+          "author": "ダニエル・キイス"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "木霊",
+    "reading": "こだま",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/アルジャーノンに花束を-ダニエル・キイス.md",
+        "book": {
+          "title": "アルジャーノンに花束を",
+          "author": "ダニエル・キイス"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "敷衍",
+    "reading": "ふえん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/アルジャーノンに花束を-ダニエル・キイス.md",
+        "book": {
+          "title": "アルジャーノンに花束を",
+          "author": "ダニエル・キイス"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "名士連",
+    "reading": "めいしれん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/アルジャーノンに花束を-ダニエル・キイス.md",
+        "book": {
+          "title": "アルジャーノンに花束を",
+          "author": "ダニエル・キイス"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "自己欺瞞",
+    "reading": "じこぎまん",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "books/アルジャーノンに花束を-ダニエル・キイス.md",
+        "book": {
+          "title": "アルジャーノンに花束を",
+          "author": "ダニエル・キイス"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "諦念",
+    "reading": "ていねん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/アルジャーノンに花束を-ダニエル・キイス.md",
+        "book": {
+          "title": "アルジャーノンに花束を",
+          "author": "ダニエル・キイス"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "知悉",
+    "reading": "ちしつ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/アルジャーノンに花束を-ダニエル・キイス.md",
+        "book": {
+          "title": "アルジャーノンに花束を",
+          "author": "ダニエル・キイス"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "陥穽",
+    "reading": "かんせい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/アルジャーノンに花束を-ダニエル・キイス.md",
+        "book": {
+          "title": "アルジャーノンに花束を",
+          "author": "ダニエル・キイス"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "符丁",
+    "reading": "ふちょう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラスの親指-道尾秀介.md",
+        "book": {
+          "title": "カラスの親指",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "三和土",
+    "reading": "たたき",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラスの親指-道尾秀介.md",
+        "book": {
+          "title": "カラスの親指",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "路傍",
+    "reading": "ろぼう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラスの親指-道尾秀介.md",
+        "book": {
+          "title": "カラスの親指",
+          "author": "道尾秀介"
+        }
+      },
+      {
+        "file": "books/今日の芸術-岡本太郎.md",
+        "book": {
+          "title": "今日の芸術",
+          "author": "岡本太郎"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "沈丁花",
+    "reading": "じんちょうげ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラスの親指-道尾秀介.md",
+        "book": {
+          "title": "カラスの親指",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "貉",
+    "reading": "むじな",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラスの親指-道尾秀介.md",
+        "book": {
+          "title": "カラスの親指",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "闖入者",
+    "reading": "ちんにゅうしゃ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラスの親指-道尾秀介.md",
+        "book": {
+          "title": "カラスの親指",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "鷹揚",
+    "reading": "おうよう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラスの親指-道尾秀介.md",
+        "book": {
+          "title": "カラスの親指",
+          "author": "道尾秀介"
+        }
+      },
+      {
+        "file": "books/希望の国のエクソダス-村上龍.md",
+        "book": {
+          "title": "希望の国のエクソダス",
+          "author": "村上龍"
+        }
+      },
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "矩形",
+    "reading": "くけい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラスの親指-道尾秀介.md",
+        "book": {
+          "title": "カラスの親指",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "胡坐",
+    "reading": "あぐら",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラスの親指-道尾秀介.md",
+        "book": {
+          "title": "カラスの親指",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "浮き世疲れ",
+    "reading": "うきよづかれ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラフル-森絵都.md",
+        "book": {
+          "title": "カラフル",
+          "author": "森絵都"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "極彩色",
+    "reading": "ごくさいしき",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラフル-森絵都.md",
+        "book": {
+          "title": "カラフル",
+          "author": "森絵都"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "珍重",
+    "reading": "ちんちょう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラフル-森絵都.md",
+        "book": {
+          "title": "カラフル",
+          "author": "森絵都"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "ジゴロ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラフル-森絵都.md",
+        "book": {
+          "title": "カラフル",
+          "author": "森絵都"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "辛苦",
+    "reading": "しんく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラフル-森絵都.md",
+        "book": {
+          "title": "カラフル",
+          "author": "森絵都"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "緑青色",
+    "reading": "ろくしょういろ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラフル-森絵都.md",
+        "book": {
+          "title": "カラフル",
+          "author": "森絵都"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "ニヒル",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/カラフル-森絵都.md",
+        "book": {
+          "title": "カラフル",
+          "author": "森絵都"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "ターンオーバーの目玉焼き",
+    "reading": "たーんおーばーのめだまやき",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/ハサミ男-殊能将之.md",
+        "book": {
+          "title": "ハサミ男",
+          "author": "殊能将之"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "彫心鏤骨",
+    "reading": "ちょうしんるこつ",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "books/ハサミ男-殊能将之.md",
+        "book": {
+          "title": "ハサミ男",
+          "author": "殊能将之"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "玉稿",
+    "reading": "ぎょっこう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/ハサミ男-殊能将之.md",
+        "book": {
+          "title": "ハサミ男",
+          "author": "殊能将之"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "無意識裡",
+    "reading": "むいしきり",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "books/ハサミ男-殊能将之.md",
+        "book": {
+          "title": "ハサミ男",
+          "author": "殊能将之"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "カリカチュア",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/ハサミ男-殊能将之.md",
+        "book": {
+          "title": "ハサミ男",
+          "author": "殊能将之"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "裏葉色",
+    "reading": "うらばいろ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/ハサミ男-殊能将之.md",
+        "book": {
+          "title": "ハサミ男",
+          "author": "殊能将之"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "擬宝珠",
+    "reading": "ぎぼし",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/レモンと殺人鬼-くがわきあゆ.md",
+        "book": {
+          "title": "レモンと殺人鬼",
+          "author": "くがわきあゆ"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "憧憬",
+    "reading": "しょうけい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/レモンと殺人鬼-くがわきあゆ.md",
+        "book": {
+          "title": "レモンと殺人鬼",
+          "author": "くがわきあゆ"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "無調性音楽",
+    "reading": "むちょうせいおんがく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/今日の芸術-岡本太郎.md",
+        "book": {
+          "title": "今日の芸術",
+          "author": "岡本太郎"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "感興",
+    "reading": "かんきょう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/今日の芸術-岡本太郎.md",
+        "book": {
+          "title": "今日の芸術",
+          "author": "岡本太郎"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "磊落",
+    "reading": "らいらく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/今日の芸術-岡本太郎.md",
+        "book": {
+          "title": "今日の芸術",
+          "author": "岡本太郎"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "百鬼夜行",
+    "reading": "ひゃっきやこう",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "books/今日の芸術-岡本太郎.md",
+        "book": {
+          "title": "今日の芸術",
+          "author": "岡本太郎"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "情趣",
+    "reading": "じょうしゅ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/今日の芸術-岡本太郎.md",
+        "book": {
+          "title": "今日の芸術",
+          "author": "岡本太郎"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "枯淡",
+    "reading": "こたん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/今日の芸術-岡本太郎.md",
+        "book": {
+          "title": "今日の芸術",
+          "author": "岡本太郎"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "頽廃",
+    "reading": "たいはい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/今日の芸術-岡本太郎.md",
+        "book": {
+          "title": "今日の芸術",
+          "author": "岡本太郎"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "愚にもつかぬ",
+    "reading": "ぐにもつかぬ",
+    "category": "idiom",
+    "sources": [
+      {
+        "file": "books/今日の芸術-岡本太郎.md",
+        "book": {
+          "title": "今日の芸術",
+          "author": "岡本太郎"
+        }
+      },
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "洋の東西を問わず",
+    "reading": "ようのとうざいをとわず",
+    "category": "idiom",
+    "sources": [
+      {
+        "file": "books/今日の芸術-岡本太郎.md",
+        "book": {
+          "title": "今日の芸術",
+          "author": "岡本太郎"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "年増",
+    "reading": "としま",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/希望の国のエクソダス-村上龍.md",
+        "book": {
+          "title": "希望の国のエクソダス",
+          "author": "村上龍"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "向付",
+    "reading": "むこうづけ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/希望の国のエクソダス-村上龍.md",
+        "book": {
+          "title": "希望の国のエクソダス",
+          "author": "村上龍"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "雲丹",
+    "reading": "うに",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/希望の国のエクソダス-村上龍.md",
+        "book": {
+          "title": "希望の国のエクソダス",
+          "author": "村上龍"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "錦糸卵",
+    "reading": "きんしたまご",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/希望の国のエクソダス-村上龍.md",
+        "book": {
+          "title": "希望の国のエクソダス",
+          "author": "村上龍"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "格子縞",
+    "reading": "こうしじま",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/希望の国のエクソダス-村上龍.md",
+        "book": {
+          "title": "希望の国のエクソダス",
+          "author": "村上龍"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "芥子色",
+    "reading": "からしいろ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/希望の国のエクソダス-村上龍.md",
+        "book": {
+          "title": "希望の国のエクソダス",
+          "author": "村上龍"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "プロバビリティの犯罪",
+    "reading": "ぷろばびりてぃのはんざい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/私たちが星座を盗んだ理由-北山猛邦.md",
+        "book": {
+          "title": "私たちが星座を盗んだ理由",
+          "author": "北山猛邦",
+          "story": "恋煩い"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "子望月",
+    "reading": "こもちづき",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/私たちが星座を盗んだ理由-北山猛邦.md",
+        "book": {
+          "title": "私たちが星座を盗んだ理由",
+          "author": "北山猛邦"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "星食",
+    "reading": "せいしょく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/私たちが星座を盗んだ理由-北山猛邦.md",
+        "book": {
+          "title": "私たちが星座を盗んだ理由",
+          "author": "北山猛邦"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "木阿弥",
+    "reading": "もくあみ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/自分のなかに毒を持て-岡本太郎.md",
+        "book": {
+          "title": "自分のなかに毒を持て",
+          "author": "岡本太郎"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "元の木阿弥",
+    "reading": "もとのもくあみ",
+    "category": "idiom",
+    "sources": [
+      {
+        "file": "books/自分のなかに毒を持て-岡本太郎.md",
+        "book": {
+          "title": "自分のなかに毒を持て",
+          "author": "岡本太郎"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "嘱託",
+    "reading": "しょくたく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "耽溺",
+    "reading": "たんでき",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "喜色",
+    "reading": "きしょく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "林立",
+    "reading": "りんりつ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "茫漠",
+    "reading": "ぼうばく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "店子",
+    "reading": "たなこ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "諒解",
+    "reading": "りょうかい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "在処",
+    "reading": "ありか",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "傾注",
+    "reading": "けいちゅう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "言祝ぐ",
+    "reading": "ことほぐ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "注進",
+    "reading": "ちゅうしん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "朴念仁",
+    "reading": "ぼくねんじん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "佇立",
+    "reading": "ちょりつ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "呻吟",
+    "reading": "しんぎん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "嘆息",
+    "reading": "たんそく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "端座",
+    "reading": "たんざ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "業",
+    "reading": "ごう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "拘泥",
+    "reading": "こうでい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "真鍮",
+    "reading": "しんちゅう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "空恐ろしい",
+    "reading": "そらおそろしい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "慇懃",
+    "reading": "いんぎん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "嗜虐心",
+    "reading": "しぎゃくしん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "飄々",
+    "reading": "ひょうひょう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "めれん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "凄絶",
+    "reading": "せいぜつ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "疾風",
+    "reading": "はやて",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "謹啓",
+    "reading": "きんけい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "装幀",
+    "reading": "そうてい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "茫洋",
+    "reading": "ぼうよう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "旧弊",
+    "reading": "きゅうへい",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "豪放磊落",
+    "reading": "ごうほうらいらく",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "勅許",
+    "reading": "ちょっきょ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "養生",
+    "reading": "ようじょう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "明朗快活",
+    "reading": "めいろうかいかつ",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "相好",
+    "reading": "そうごう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "徴候",
+    "reading": "ちょうこう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "慟哭",
+    "reading": "どうこく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "畢竟",
+    "reading": "ひっきょう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "透徹",
+    "reading": "とうてつ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "輾転反側",
+    "reading": "てんてんはんそく",
+    "category": "yoji",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "すまじきものは宮仕え",
+    "reading": "すまじきものはみやづかえ",
+    "category": "idiom",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "ご相伴に預かる",
+    "reading": "ごしょうばんにあずかる",
+    "category": "idiom",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "中秋の名月",
+    "reading": "ちゅうしゅうのめいげつ",
+    "category": "idiom",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "ツーカーの仲",
+    "reading": "つーかーのなか",
+    "category": "idiom",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "千々に思い乱れる",
+    "reading": "ちじにおもいみだれる",
+    "category": "idiom",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "ご自愛専一に",
+    "reading": "ごじあいせんいつに",
+    "category": "idiom",
+    "sources": [
+      {
+        "file": "books/舟を編む-三浦しをん.md",
+        "book": {
+          "title": "舟を編む",
+          "author": "三浦しをん"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "羊歯",
+    "reading": "しだ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/限りなく透明に近いブルー-村上龍.md",
+        "book": {
+          "title": "限りなく透明に近いブルー",
+          "author": "村上龍"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "浪花節",
+    "reading": "なにわぶし",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/限りなく透明に近いブルー-村上龍.md",
+        "book": {
+          "title": "限りなく透明に近いブルー",
+          "author": "村上龍"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "横恋慕",
+    "reading": "よこれんぼ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/鬼の足音-道尾秀介.md",
+        "book": {
+          "title": "鬼の足音",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "蠢く",
+    "reading": "うごめく",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/鬼の足音-道尾秀介.md",
+        "book": {
+          "title": "鬼の足音",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "岨道",
+    "reading": "そわみち",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/鬼の足音-道尾秀介.md",
+        "book": {
+          "title": "鬼の足音",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "薄暮",
+    "reading": "はくぼ",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/鬼の足音-道尾秀介.md",
+        "book": {
+          "title": "鬼の足音",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "鼻緒",
+    "reading": "はなお",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/鬼の足音-道尾秀介.md",
+        "book": {
+          "title": "鬼の足音",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "猫車",
+    "reading": "ねこぐるま",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/鬼の足音-道尾秀介.md",
+        "book": {
+          "title": "鬼の足音",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "御影石",
+    "reading": "みかげいし",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/鬼の足音-道尾秀介.md",
+        "book": {
+          "title": "鬼の足音",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "左義長",
+    "reading": "さぎちょう",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/鬼の足音-道尾秀介.md",
+        "book": {
+          "title": "鬼の足音",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "ぴかどん",
+    "category": "word",
+    "sources": [
+      {
+        "file": "books/鬼の足音-道尾秀介.md",
+        "book": {
+          "title": "鬼の足音",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  },
+  {
+    "surface": "欠伸を嚙み殺す",
+    "reading": "あくびをかみころす",
+    "category": "idiom",
+    "sources": [
+      {
+        "file": "books/鬼の足音-道尾秀介.md",
+        "book": {
+          "title": "鬼の足音",
+          "author": "道尾秀介"
+        }
+      }
+    ]
+  }
+]

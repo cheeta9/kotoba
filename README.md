@@ -2,11 +2,24 @@
 
 nb-home に書き留めた言葉（単語・四字熟語・外国語など）から出題する、意味当てクイズアプリ。
 
-## 構成（予定）
+## 構成
 
 - 単語の元データは [cheeta9/nb-home](https://github.com/cheeta9/nb-home) の `words/vocab.md` と `books/*.md`
-- ビルド時にスクリプトで単語を集めて `data/dict.json`（単語・読み・意味・出典）を作る
-- アプリは `dict.json` を読むだけの静的サイト
+- `pnpm extract` で単語を集めて `data/words.json`（表記・読み・出典）、意味は `data/dict.json` に置く。どちらも git 管理する
+- アプリはこの2つをビルド時に取り込むだけの静的サイト。nb-home がなくてもビルドできる
+
+## クイズ
+
+```sh
+pnpm dev   # http://localhost:5173
+```
+
+- 4択。「意味 → 言葉」と「言葉 → 意味」の2通り
+- 出す種類（言葉・四字熟語・外国語）と問題数（10・20・全部）を選べる
+- 答えると読み・原語・出会った本を表示。間違えたときは選んだ言葉の意味も出す
+- キーボードは 1〜4 で選択、Enter で次へ
+- 成績はブラウザの localStorage に保存し、「間違えた言葉を多めに出す」で苦手な言葉が出やすくなる
+- 出題ロジックは `src/lib/quiz.ts`（`pnpm test` でテスト）
 
 ## 単語を集める
 
@@ -15,7 +28,7 @@ pnpm extract                 # ~/src/github.com/cheeta9/nb/home から集める
 pnpm extract /path/to/nb-home  # 場所を指定する（環境変数 NB_HOME でも可）
 ```
 
-`data/words.json` に書き出す（生成物なので git 管理外）。書き方のルールから外れた行は警告として表示する。
+`data/words.json` に書き出す。nb-home に言葉を足したら実行してコミットする。書き方のルールから外れた行は警告として表示する。
 nb-home 側の書き方のルールは nb-home の `.claude/CLAUDE.md` を参照。
 
 | category | 元のセクション |
