@@ -2,6 +2,8 @@
 
 nb-home に書き留めた言葉（単語・四字熟語・外国語など）から出題する、意味当てクイズアプリ。
 
+https://cheeta9.github.io/kotoba/ （main に push すると GitHub Actions で自動で公開される）
+
 ## 構成
 
 - 単語の元データは [cheeta9/nb-home](https://github.com/cheeta9/nb-home) の `words/vocab.md` と `books/*.md`
