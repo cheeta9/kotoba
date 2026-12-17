@@ -18,16 +18,26 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+      # data/ は private の kotoba-data（サブモジュール）。読み取り専用のデプロイキーで、記録されたコミットを取ってくる
+      - id: data
+        run: echo "sha=$(git ls-tree HEAD data | awk '{print $3}')" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v5
+        with:
+          repository: cheeta9/kotoba-data
+          ref: ${{ steps.data.outputs.sha }}
+          ssh-key: ${{ secrets.DATA_DEPLOY_KEY }}
+          path: data
+          persist-credentials: false
       - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version-file: .node-version
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
       - run: pnpm build
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
 
